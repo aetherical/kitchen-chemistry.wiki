@@ -1,0 +1,1 @@
+Strawberry cells have 8 copies 
