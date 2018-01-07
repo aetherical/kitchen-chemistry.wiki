@@ -1,0 +1,1 @@
+Sodium Acetate, or "Hot Snow", is the product of a reaction between Sodium Bicarbonate (baking soda) and Acetic Acid (Vinegar).
